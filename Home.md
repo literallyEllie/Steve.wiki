@@ -5,7 +5,7 @@ Welcome to the long awaited Steve Wiki page 😄
 See the topics to the right for fun stuff.
 
 ## Steve Origins
-Steve was founded on the 3. Feburary 2018 and created by Ellie, the first community moderator (hehe). At first, it was considered the name to VentureBot as suggested by FatherKarusi, the second moderator, but the man at the top decided Steve and the iconic Steve icon was chosen to go for the bot. It then entered the Discord servers on the 7. Feburary 2018. 
+Steve was founded on the 3. Feburary 2018 and created by Ellie, the first community moderator (hehe). At first, it was considered the name to VentureBot as suggested by FatherKaramasi, the second moderator, but the man at the top decided Steve and the iconic Steve icon was chosen to go for the bot. It then entered the Discord servers on the 7. Feburary 2018. 
 
 The initial added features included:
 * Custom comands

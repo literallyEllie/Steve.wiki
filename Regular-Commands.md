@@ -2,7 +2,7 @@
 _The commands must be prefixed with *!*_
 
 ### Steve
-_Gives an explanation about the bot and for admins, exclusive admin commands_
+_Gives an explanation about the bot and for admins, exclusive admin commands when another arguement is specified_
 
 ### McStatus
 _Displays the current states of Mojang services accurate to 5 minutes_

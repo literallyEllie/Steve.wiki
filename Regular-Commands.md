@@ -18,6 +18,8 @@ The services status gathered are:
 * Mojang API (api.mojang.com)
 * Mojang.com
 
+The command will also display when the stats were last refreshed in the timestamp of the embed.
+
 ### FixTimings
 _Fixes a broken timings link provided by some builds of Spigot_
 

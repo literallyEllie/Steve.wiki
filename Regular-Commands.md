@@ -6,6 +6,7 @@ _Gives an explanation about the bot and for admins, exclusive admin commands_
 
 ### McStatus
 _Displays the current states of Mojang services accurate to 5 minutes_
+
 Statuses are aquired from an official Mojang endpoint at https://status.mojang.com/check and will be either: green, yellow, red or unknown.
 
 The services status gathered are:

@@ -6,7 +6,7 @@ The bot analyzes every single message sent through 5 different checks. These che
 * Itself (maybe covered above :p) 
 
 The message will be passed through every check, if a message check decides the message violates then it will not check anymore. The checks are:
-* Spam Check - The frontline for preventing spam attacks on the server. *The alogrithm is ommited from the open source code as it has been targeted before_
+* Spam Check - The frontline for preventing spam attacks on the server. _The alogrithm is ommited from the open source code as it has been targeted before_
 * Message History - Ensuring no duplicate messages from the same users and kicking them if a threshold is reached.
 * Tag checking - Ensuring only a reasonable amount of tags are included in a message 
 * Advert checks - Ensuring any link posted is whitelisted

@@ -24,6 +24,9 @@ _Custom commands for the server or globally_
 * `<set> <name> <description | response> <value>`
 * `<list> [page]`  
 
+### ReactSetup
+_A pretty ignored feature of the bot having it as a sort of entry point for users to join, but has never been fully tested or implemented_
+
 ### Promo
 _Register a promo code which will be prompted when a regex is matched from a user_
 

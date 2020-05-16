@@ -23,6 +23,7 @@ The command will also display when the stats were last refreshed in the timestam
 
 ### FixTimings
 _Fixes a broken timings link provided by some builds of Spigot_
-
+* **Arguments:** `<link to fix>`
+* **Aliases:** `ft`
 
 ***

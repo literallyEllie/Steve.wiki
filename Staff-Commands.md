@@ -46,3 +46,6 @@ _Register a promo code which will be prompted when a regex is matched from a use
 
 ### Shutdown
 _Shutsdown the bot_
+
+
+***
